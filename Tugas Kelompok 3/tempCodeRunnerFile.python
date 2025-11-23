@@ -1,0 +1,17 @@
+import os
+os.system('cls')
+import tes
+import json
+
+usn = ""
+password = ""
+
+while usn != "Kelompok 3" or password != "Mobile":
+  usn = input("Masukkan Username: ")
+  password = input("Masukkan Password: ")
+  if usn == "Kelompok 3" and password == "Mobile":
+    print("Login Berhasil")
+    print("=" * 10, "Sistem Perpustakaan", "=" * 10)
+    tes.tambah_anggota()
+  else:
+    print("Gagal Login")
