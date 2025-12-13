@@ -1,0 +1,53 @@
+{
+    "peminjaman": [
+        {
+            "id_peminjaman": "P004",
+            "id_anggota": "3202516116",
+            "id_buku": "B03",
+            "tanggal_pinjam": "2025-11-17",
+            "tanggal_kembali": "2025-11-18"
+        },
+        {
+            "id_peminjaman": "P005",
+            "id_anggota": "3202516116",
+            "id_buku": "B50",
+            "tanggal_pinjam": "2025-11-18",
+            "tanggal_kembali": "2025-11-20"
+        },
+        {
+            "id_peminjaman": "P006",
+            "id_anggota": "3202516116",
+            "id_buku": "B01",
+            "tanggal_pinjam": "2025-11-18",
+            "tanggal_kembali": "2025-12-01"
+        },
+        {
+            "id_peminjaman": "P007",
+            "id_anggota": "3202516100",
+            "id_buku": "B01",
+            "tanggal_pinjam": "2025-11-19",
+            "tanggal_kembali": "2025-11-19"
+        },
+        {
+            "id_peminjaman": "P008",
+            "id_anggota": "3202516100",
+            "id_buku": "B01",
+            "tanggal_pinjam": "2025-11-20",
+            "tanggal_kembali": null
+        },
+        {
+            "id_peminjaman": "P009",
+            "id_anggota": "3202516116",
+            "id_buku": "B30",
+            "tanggal_pinjam": "2025-12-01",
+            "tanggal_kembali": "2025-12-01"
+        },
+        {
+            "id_peminjaman": "P007",
+            "id_anggota": "3202516116",
+            "id_buku": "B29",
+            "tanggal_pinjam": "2025-12-08",
+            "tanggal_kembali": "2025-12-08"
+        }
+    ]
+}

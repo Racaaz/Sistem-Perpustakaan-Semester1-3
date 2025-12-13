@@ -1,0 +1,454 @@
+{
+    "buku": [
+        {
+            "id": "B01",
+            "Judul Buku": "Pemrograman Java Dengan Spring",
+            "Pengarang": "Feri Djuandi",
+            "Tahun Terbit": 2016,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B02",
+            "Judul Buku": "Sistem Operasi: Konsep & Membuat Linux, OpenWRT & ROM Android",
+            "Pengarang": "Onno W. Purbo",
+            "Tahun Terbit": 2019,
+            "Penerbit": "ANDI (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B03",
+            "Judul Buku": "Jurus Rahasia Menguasai Pemrograman Android",
+            "Pengarang": "Muhammad Nurhidayat",
+            "Tahun Terbit": 2018,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Indianapolis, USA",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B04",
+            "Judul Buku": "Struktur Data",
+            "Pengarang": "Bambang Harianto,Ir.M.T",
+            "Penerbit": "Informatika Bandung",
+            "Tahun Terbit": 2003,
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B05",
+            "Judul Buku": "Membuat Aplikasi IoT",
+            "Pengarang": "Hardana",
+            "Tahun Terbit": 2019,
+            "Penerbit": "Lokomedia",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B06",
+            "Judul Buku": "Membuat Aplikasi Mobile dengan Hppsmakerstore",
+            "Pengarang": "Rio hakim Zul Yusuf",
+            "Tahun Terbit": 2020,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B07",
+            "Judul Buku": "Aplikasi Pembelajaran Berbasis Android dengan Thunkable",
+            "Pengarang": "Ani Ismayani",
+            "Tahun Terbit": 2018,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B08",
+            "Judul Buku": "Membuat Aplikasi Android dengan Android Studio",
+            "Pengarang": "Yudha Yudhanto",
+            "Tahun Terbit": 2017,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B09",
+            "Judul Buku": "Struktur Data Menggunakan Java",
+            "Pengarang": "L.N.Harnaningrum",
+            "Tahun Terbit": 2010,
+            "Penerbit": "Graha Ilmu",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B10",
+            "Judul Buku": "Merancang Aplikasi Toko Online dengan Laravel dan Android",
+            "Pengarang": "Yudha Yudhanto",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B11",
+            "Judul Buku": "Aplikasi Data Interaktif dengan Streamlit Python",
+            "Pengarang": "Randi Andika Putra",
+            "Tahun Terbit": 2024,
+            "Penerbit": "Anak Hebat Indonesia (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B12",
+            "Judul Buku": "Belajar Singkat Pemrograman C",
+            "Pengarang": "Budi Raharjo",
+            "Tahun Terbit": 2017,
+            "Penerbit": "Modula",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B13",
+            "Judul Buku": "Coding Penting di Era Revolusi Industri",
+            "Pengarang": "Yeni Mulyani",
+            "Tahun Terbit": 2020,
+            "Penerbit": "Pustaka Baru Press",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B14",
+            "Judul Buku": "Aplikasi IoT dengan Arduino dan Android",
+            "Pengarang": "Sigit Wasista",
+            "Tahun Terbit": 2020,
+            "Penerbit": "CV Budi Utama",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B15",
+            "Judul Buku": "Sensor Layar Sentuh Aplikasi Teknologi Nano",
+            "Pengarang": "Safudin Muis",
+            "Tahun Terbit": 2011,
+            "Penerbit": "Graha Ilmu",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B16",
+            "Judul Buku": "Akses Internet Via Ponsel",
+            "Pengarang": "Rina Fiati",
+            "Tahun Terbit": "2005",
+            "Penerbit": "ANDI Yogyakarta",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 8
+        },
+        {
+            "id": "B17",
+            "Judul Buku": "Kumpulan Aplikasi Windows Mobile",
+            "Pengarang": "Domukus Juju & MataMaya Studio",
+            "Tahun Terbit": "2017",
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B18",
+            "Judul Buku": "Create Your Own Android Application",
+            "Pengarang": "Nadia Firly",
+            "Tahun Terbit": "2018",
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B19",
+            "Judul Buku": "Semua Bisa Menjadi Programmer",
+            "Pengarang": "Ir. Yuniar Supriadi",
+            "Tahun Terbit": "2020",
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B20",
+            "Judul Buku": "Membuat Sistem Monitoring Pelanggaran Siswa Berbasis Web dan Android",
+            "Pengarang": "Wahyu Kurniawan",
+            "Tahun Terbit": "2019",
+            "Penerbit": "CV. LOKOMEDIA",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B21",
+            "Judul Buku": "Pemrograman Berorientasi Objek Menggunakan C#",
+            "Pengarang": "Adi Nugroho",
+            "Tahun Terbit": "2017",
+            "Penerbit": "ANDI Yogyakarta",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B22",
+            "Judul Buku": "Algortima & Struktur Data Linear Dengan JAVA",
+            "Pengarang": "Siswanto",
+            "Tahun Terbit": "2010",
+            "Penerbit": "Graha Ilmu",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 7
+        },
+        {
+            "id": "B23",
+            "Judul Buku": "Aplikasi SMS dengan PHP MySQL",
+            "Pengarang": "Frangky Rawung",
+            "Tahun Terbit": 2017,
+            "Penerbit": "Gava Media",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B24",
+            "Judul Buku": "108Tips Mengoptimalkan Ponsel Android",
+            "Pengarang": "Andi Krisianto, ST.",
+            "Tahun Terbit": 2018,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B25",
+            "Judul Buku": "Aplikasi Inventory Menggunakan Java NetBeans,XAMPP, dan iReport",
+            "Pengarang": "Hendra Kurniawan, Eri Mardiani, Nur Rahmansyah",
+            "Tahun Terbit": 2013,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 6
+        },
+        {
+            "id": "B26",
+            "Judul Buku": "Mudah Membuat Aplikasi Android dengan ionic 3",
+            "Pengarang": "Rohi Abdulloh",
+            "Tahun Terbit": 2018,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B27",
+            "Judul Buku": "Pemrograman Berorientasi Objek Menggunakan JAVA",
+            "Pengarang": "Adam Mukharil Bachtiar & Firman Nizammudin Fakhrul",
+            "Tahun Terbit": 2018,
+            "Penerbit": "Informatika",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 7
+        },
+        {
+            "id": "B28",
+            "Judul Buku": "JAVA untuk Pemrograman C/C++",
+            "Pengarang": "Michael C. Daconta",
+            "Tahun Terbit": 1997,
+            "Penerbit": "ANDI and John Wiley & Sons, inc.",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B29",
+            "Judul Buku": "Pemrograman Aplikasi Mobile Smartphone dan Tablet PC Berbasis Android ",
+            "Pengarang": "Nazrudin Safaat H.",
+            "Tahun Terbit": 2015,
+            "Penerbit": "Informatika Bandung",
+            "Tempat Terbit": "Pontianak",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B30",
+            "Judul Buku": "Koleksi Program Tugas Akhir dan Skripsi Dengan Android",
+            "Pengarang": "Ir. Yuniar Supriadi",
+            "Tahun Terbit": 2017,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B31",
+            "Judul Buku": "Koleksi Program Web JAVA",
+            "Pengarang": "Ir. Yuniar Supriadi",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B32",
+            "Judul Buku": "Konsep Dan Teknik Menguasai Modern OOP di PHP",
+            "Pengarang": "Awan Pribadi Basuki",
+            "Tahun Terbit": 2017,
+            "Penerbit": "CV. LOKOMEDIA",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 7
+        },
+        {
+            "id": "B33",
+            "Judul Buku": "Kumpulan Aplikasi JAVA",
+            "Pengarang": "Jubilee Enterprise",
+            "Tahun Terbit": 2015,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B34",
+            "Judul Buku": "Lancar JAVA dan Javascript",
+            "Pengarang": "Jubilee Enterprise",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 6
+        },
+        {
+            "id": "B35",
+            "Judul Buku": "Pemrograman Android dengan Android Studio IDE",
+            "Pengarang": "Seng Hansum, S.Si, M.Cs, Marcel Bonar Kristanda, S.Kom., M.Sc., Michael Wijaya Saputra S.Kom",
+            "Tahun Terbit": 2018,
+            "Penerbit": "ANDI (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 6
+        },
+        {
+            "id": "B36",
+            "Judul Buku": "ANDROID Application Development for Rookies with Database",
+            "Pengarang": "Nadia Firly",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 4
+        },
+        {
+            "id": "B37",
+            "Judul Buku": "Mudah Belajar JAVA Revisi Kedua",
+            "Pengarang": "Budi Raharjo, Imam Heryanto, Arif Haryono",
+            "Tahun Terbit": 2012,
+            "Penerbit": "Informatika Bandung",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B38",
+            "Judul Buku": "Algoritma & Pemrograman Menggunakan Java",
+            "Pengarang": "Abdul Kadir",
+            "Tahun Terbit": 2018,
+            "Penerbit": "CV ANDI OFFSET",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 3
+        },
+        {
+            "id": "B39",
+            "Judul Buku": "Pemrograman Aplikasi Android dengan ANDROID STUDIO, PHOTOSHOP, dan AUDITION",
+            "Pengarang": "Herlinah, S.KOM, M.Si., Musliadi KH, S.Kom.",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 9
+        },
+        {
+            "id": "B40",
+            "Judul Buku": "Langkah Mudah Membuat Aplikasi Android Tanpa Coding",
+            "Pengarang": "Siti Olis & Dian WP",
+            "Tahun Terbit": 2024,
+            "Penerbit": "Anak Hebat Indonesia (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B41",
+            "Judul Buku": "Firebase Membangun Aplikasi Berbasis Android",
+            "Pengarang": "Rpsyana Fitria Purnomo, Onno w. Purbo, RZ. Abd. Aziz",
+            "Tahun Terbit": 2020,
+            "Penerbit": "ANDI (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 6
+        },
+        {
+            "id": "B42",
+            "Judul Buku": "Membangun Object Oriented Software dengan Java dan Object Database",
+            "Pengarang": "Djon Irwanto, S.Kom, MM",
+            "Tahun Terbit": 2007,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 10
+        },
+        {
+            "id": "B43",
+            "Judul Buku": "Pengenalan PHP dan Java untuk Pemula",
+            "Pengarang": "Jubilee Enterprise",
+            "Tahun Terbit": 2016,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 2
+        },
+        {
+            "id": "B44",
+            "Judul Buku": "Dasar Dasar Pemrograman Java NETBEANS Database, UML, dan Interface",
+            "Pengarang": "Yuni Sugiarti, S.T., M.Kom",
+            "Tahun Terbit": 2018,
+            "Penerbit": "PT. Remaja Rosdakarya",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B45",
+            "Judul Buku": "Koleksi Program Web Java",
+            "Pengarang": "Ir. Yuniar Supriadi",
+            "Tahun Terbit": 2019,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 9
+        },
+        {
+            "id": "B46",
+            "Judul Buku": "Mengenal Java dan Database dengan NetBeans",
+            "Pengarang": "Jubilee Enterprise",
+            "Tahun Terbit": 2015,
+            "Penerbit": "PT Elex Media Komputindo",
+            "Tempat Terbit": "Jakarta",
+            "Jumlah Eksemplar": 10
+        },
+        {
+            "id": "B47",
+            "Judul Buku": "Rekayasa Perangkat Lunak Berorientasi Objek Menggunakan PHP",
+            "Pengarang": "Prof. Dr. Ir. Riri Fitri Sari, M. M., M.Sc., DTM, SMIEEE., Ardiati Utami S",
+            "Tahun Terbit": 2021,
+            "Penerbit": "ANDI (Anggota IKAPI)",
+            "Tempat Terbit": "Yogyakarta",
+            "Jumlah Eksemplar": 11
+        },
+        {
+            "id": "B48",
+            "Judul Buku": "Pemrograman Dasar C-Java-C#",
+            "Pengarang": "Erico Darmawan H.",
+            "Tahun Terbit": 2009,
+            "Penerbit": "Informatika Bandung",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 5
+        },
+        {
+            "id": "B49",
+            "Judul Buku": "Artificial Intelligence: Searching, Reasoning, Planning, dan Learning",
+            "Pengarang": "Suyanto",
+            "Tahun Terbit": 2014,
+            "Penerbit": "Informatika Bandung",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 8
+        },
+        {
+            "id": "B50",
+            "Judul Buku": "Machine Learning Tingkat Dasar dan Lanjut",
+            "Pengarang": "Suyanto",
+            "Tahun Terbit": 2018,
+            "Penerbit": "Informatika Bandung",
+            "Tempat Terbit": "Bandung",
+            "Jumlah Eksemplar": 9
+        }
+    ]
+}
